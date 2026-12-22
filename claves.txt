@@ -1,0 +1,7 @@
+TWILIO_ACCOUNT_SID = 'ACec2ad7d386cf9af7a29220b1af5b6c66'
+TWILIO_AUTH_TOKEN = '5dea204c5d03c0d37ee18a3c461a23c3'
+TWILIO_WHATSAPP_NUMBER = 'whatsapp:+14155238886'
+
+app.config['SECRET_KEY'] = 'tu_clave_secreta_aqui'
+
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///catalogo.db'
